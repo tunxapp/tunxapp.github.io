@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tunx Privacy Policy</title>
+<meta name="description" content="What the Tunx apps collect, and what they don't.">
+<style>
+  :root { color-scheme: light dark; --text: #1a1a1a; --muted: #666; --bg: #fff; --line: #e5e5e5; --code: #f4f4f4; }
+  @media (prefers-color-scheme: dark) { :root { --text: #e8e8e8; --muted: #9a9a9a; --bg: #111; --line: #2a2a2a; --code: #1d1d1d; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 24px 0 4px; }
+  .muted { color: var(--muted); }
+  ul { padding-left: 1.25rem; }
+  li { margin: 4px 0; }
+  code { background: var(--code); padding: 1px 5px; border-radius: 4px; font-size: .9em; word-break: break-all; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+<h1>Tunx Privacy Policy</h1>
+<p class="muted">Effective date: 26 November 2026</p>
+
+<p>Tunx is a client that connects your device to servers you choose. It has no accounts, no ads and no servers of its own. This policy explains what the Tunx apps for Android, iOS and macOS collect, and what they don't.</p>
+
+<h2>In short</h2>
+<ul>
+  <li>Your servers, subscription links, configurations and traffic are never sent to us.</li>
+  <li>The Android app sends crash reports and basic, anonymous connection statistics to Google Firebase, so we can fix bugs and keep Tunx fast.</li>
+  <li>The iOS and macOS apps collect nothing.</li>
+</ul>
+
+<h2>What stays on your device</h2>
+<p>Everything you add to Tunx is stored only on your device: subscription links, server configurations, settings and the names you see in the app. Tunx doesn't back it up to the cloud. Deleting the app deletes it.</p>
+<p>QR codes are read on your device. Camera images are not saved or sent anywhere.</p>
+
+<h2>Your traffic</h2>
+<p>When the VPN is on, your device's traffic goes through an encrypted tunnel to the server you chose, which is run by you or by a provider you picked. Tunx does not see, log, store or send your traffic, the websites you visit or your DNS queries to us or to anyone else.</p>
+
+<h2>Connections Tunx makes for you</h2>
+<ul>
+  <li><strong>Your servers.</strong> To connect, and to test latency, Tunx contacts the servers in your configurations. A latency test loads <code>https://www.google.com/generate_204</code> through each server.</li>
+  <li><strong>Your subscription provider.</strong> To update a subscription, Tunx downloads its link from your provider. The request carries no identifier of you or your device. Your provider sees the request like any website does and handles it under its own policy.</li>
+</ul>
+
+<h2>What the Android app collects</h2>
+<p>The Android app uses two Google Firebase services. Google processes this data on our behalf as a service provider.</p>
+
+<h3>Crash reports (Firebase Crashlytics)</h3>
+<ul>
+  <li>What went wrong: stack traces and the app's state at the time, including whether the VPN was on and which transport it used.</li>
+  <li>Device and app details: device model, Android version, app version.</li>
+  <li>A random installation identifier, so that repeated crashes on one device count once.</li>
+</ul>
+
+<h3>Usage statistics (Google Analytics for Firebase)</h3>
+<ul>
+  <li>Connection results: whether a connection succeeded, the transport, a general reason when it failed (for example "permission"), and the kind of network (Wi-Fi, mobile data or other).</li>
+  <li>Connection quality, in ranges: how long connecting and sessions took, and the app's CPU and memory use.</li>
+  <li>Standard app information: app version, device model, Android version, language, and when the app is first opened and used.</li>
+  <li>Approximate location (country or city), which Google infers from your IP address. Tunx itself never accesses your location.</li>
+  <li>A random app-instance identifier.</li>
+</ul>
+<p>None of these include server addresses, subscription links, error messages that could contain an address, or anything about your traffic.</p>
+<p>We don't collect the Android advertising ID, don't use this data for advertising or personalization, don't sell it and don't share it with anyone else. It is sent encrypted (HTTPS).</p>
+<p><strong>How long it's kept.</strong> Crash reports are kept for 90 days. Usage statistics are kept for 2 months; Google may keep aggregated reports that no longer identify a device.</p>
+<p><strong>Why.</strong> To find and fix crashes and connection failures and to keep the app fast and light on battery. This is our legitimate interest in keeping Tunx working, and the data is limited to what that needs.</p>
+<p>Google's handling of this data: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a> and <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
+
+<h2>Other permissions</h2>
+<ul>
+  <li><strong>Notifications:</strong> to show that the VPN is on.</li>
+  <li><strong>Camera:</strong> only when you choose to scan a QR code.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Tunx is not directed at children under 13 and does not knowingly collect data from them.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live, you may have the right to access, correct or delete your data, or to object to its processing. The data we receive isn't linked to your name, email or account, so we usually can't tell which records are yours; if you contact us, we'll do what we can. You can stop all collection at any time by uninstalling the app.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we'll update it here and change the effective date above. Significant changes will also be announced in the Tunx Telegram channel.</p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:info@kevleen.dev">info@kevleen.dev</a><br>Telegram: <a href="https://t.me/tunx">t.me/tunx</a></p>
+</main>
+</body>
+</html>
